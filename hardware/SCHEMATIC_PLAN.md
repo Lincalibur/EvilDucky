@@ -49,16 +49,16 @@ Nets: `VBUS_A`, `VBUS_C`, `V5`, `+3V3`, `GND`.
 
 | Function | Net | Pin / GPIO |
 |---|---|---|
-| Native USB D− | `USB_DN` | **GPIO19** (fixed) |
-| Native USB D+ | `USB_DP` | **GPIO20** (fixed) |
+| Native USB D− | `USB_D_N` | **GPIO19** (fixed) |
+| Native USB D+ | `USB_D_P` | **GPIO20** (fixed) |
 | UART TX → CP2102N RXD | `U0TXD` | **GPIO43** |
 | UART RX ← CP2102N TXD | `U0RXD` | **GPIO44** |
 | Boot strap / button / auto-reset | `IO0` | **GPIO0** |
 | Chip reset / button / auto-reset | `EN` | **EN** pin |
-| SD SCK | `SD_SCK` | **GPIO12** |
-| SD MOSI | `SD_MOSI` | **GPIO11** |
-| SD MISO | `SD_MISO` | **GPIO13** |
-| SD CS | `SD_CS` | **GPIO10** |
+| SD SCK | `SD_SCK` | **GPIO39** |
+| SD MOSI | `SD_MOSI` | **GPIO40** |
+| SD MISO | `SD_MISO` | **GPIO38** |
+| SD CS | `SD_CS` | **GPIO41** |
 | WS2812 data out | `LED_DIN` | **GPIO48** |
 | User button (optional) | `BTN_USER` | **GPIO14** |
 | Power | `+3V3` / `GND` | 3V3 + GND pins |
@@ -70,8 +70,8 @@ Leave strapping pins GPIO45/46 at their default states (do not use as I/O).
 
 ## Native USB (USB-A, HID)
 
-- `U1.GPIO19` → `USB_DN` → **J1 D−**
-- `U1.GPIO20` → `USB_DP` → **J1 D+**
+- `U1.GPIO19` → `USB_D_N` → **J1 D−**
+- `U1.GPIO20` → `USB_D_P` → **J1 D+**
 - `J1 VBUS` → `VBUS_A` (to power-OR); `J1 GND` → `GND`
 - Optional **U4 USBLC6-2SC6** across D+/D− for ESD (I/O pins to data lines, VBUS to `VBUS_A`).
 - No external series resistors needed (S3 USB PHY is internally terminated). Keep traces short,
@@ -86,6 +86,8 @@ Leave strapping pins GPIO45/46 at their default states (do not use as I/O).
 - `J2 D+` → **U2 CP2102N D+**; `J2 D−` → **U2 CP2102N D−**.
 - **CP2102N power:** `VBUS_C` → VREGIN (+4.7µF). Tie VIO to the internal 3V3/VDD so UART logic is
   3.3V (matches the S3). Decouple VDD with 0.1µF + 1µF per datasheet typical app circuit.
+- **CP2102N VBUS sense:** `VBUS_C` → **R11 22.1kΩ** → `CP_VBUS` (U2 VBUS pin) → **R12 47.5kΩ** → `GND`.
+- **CP2102N reset:** U2 RSTb (`CP_RST`) → **R13 1kΩ** → `CP_VDD` (QFN-28 has no VIO pin).
 - **UART to S3 (cross TX/RX):**
   - `U2 TXD` → `U0RXD` (`U1.GPIO44`)
   - `U2 RXD` → `U0TXD` (`U1.GPIO43`)
@@ -113,10 +115,10 @@ Nets involved: `DTR`, `RTS`, `EN`, `IO0`.
 
 ## MicroSD (J3, SPI, 3.3V)
 
-- `SD_SCK` (GPIO12) → J3 CLK
-- `SD_MOSI` (GPIO11) → J3 CMD/DI
-- `SD_MISO` (GPIO13) → J3 DAT0/DO
-- `SD_CS` (GPIO10) → J3 CD/DAT3 (CS)
+- `SD_SCK` (GPIO39) → J3 CLK
+- `SD_MOSI` (GPIO40) → J3 CMD/DI
+- `SD_MISO` (GPIO38) → J3 DAT0/DO
+- `SD_CS` (GPIO41) → J3 CD/DAT3 (CS)
 - Power J3 from `+3V3`; `GND` to GND.
 - Add 10kΩ pull-ups to 3V3 on CS (and optionally MISO). 100nF decoupling at the slot.
 

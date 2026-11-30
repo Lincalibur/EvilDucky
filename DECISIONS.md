@@ -20,11 +20,12 @@ Session Log), so there's no confusion about the current state of the code/design
   - **USB-A built as a standard USB-A male connector** (not board-edge gold-finger, for v1).
   - *Hard constraint:* the S3 has only ONE native USB PHY; it's committed to USB-A, so USB-C
     must go via a UART bridge, not native USB.
-- **Storage:** MicroSD slot (SPI, 3.3 V) retained + internal SPIFFS.
+- **Storage:** MicroSD slot (SPI, 3.3 V) retained + internal SPIFFS. SD pins: CS=GPIO41,
+  MOSI=GPIO40, SCK=GPIO39, MISO=GPIO38 (firmware must use these).
 - **Other confirmed parts/blocks:** LM1117-3.3 regulator; WS2812 (2020) RGB LED; auto-reset
   circuit (bridge DTR/RTS → EN/GPIO0); 2× 5.1 kΩ USB-C CC resistors; BOOT + EN buttons;
   power-OR (diode/ideal-diode) between the two VBUS sources.
-- **EDA tool:** KiCad 8. **Fab:** JLCPCB/PCBWay (TBD). **Firmware:** Arduino/ESP32 + DuckyScript.
+- **EDA tool:** KiCad 10.0.6 (installed version; files do not open in KiCad 8). **Fab:** JLCPCB/PCBWay (TBD). **Firmware:** Arduino/ESP32 + DuckyScript.
 - **License:** MIT (keep CiferTech attribution for reused firmware).
 
 ### Branch strategy (strict — never deviate)
@@ -38,17 +39,39 @@ Session Log), so there's no confusion about the current state of the code/design
 - [ ] Headline feature beyond reference (button-select payload / stealth mode / OLED / BLE).
 - [ ] Fab/assembly house (JLCPCB vs PCBWay).
 - [ ] Exact BOM part numbers (pull from repo `EvilDuckS3-BOM.xls` + finalize in KiCad).
+- [ ] **Before ordering:** CP2102N caps (C9 1µF → 4.7µF; add 100nF at VREGIN).
+- [ ] **Before ordering:** LM1117 dropout — ~4.6V in leaves ~1.3V headroom, about its worst case.
+- [ ] **Before ordering:** WS2812B-2020 on 3.3V, below many datasheets' 3.7V minimum.
+- [ ] **Before ordering:** set USB track widths for 90Ω from the fab's stackup (not tuned yet).
+- [ ] **Before ordering:** verify USB-A overhang, auto-reset vs the DevKitC-1 schematic, and the
+      fab's limits for U1's 0.2mm vias and J2's 0.194mm hole clearance.
+- [ ] Add power flags to clear the 5 remaining ERC errors.
 
 **Resolved this session:** module = N16R8; bridge = CP2102N; USB-A = standard connector.
 
 ### Current phase
-**Phase 2 (schematic) — started.** `hardware/SCHEMATIC_PLAN.md` drafted: full pin map + net-by-net
-plan for every block. Next: enter it into KiCad 8 and run ERC. PLAN.md still recommends proving
-firmware on an ESP32-S3-DevKitC before committing the board.
+**Phase 2/3 — first-pass schematic and routed 4-layer PCB in `hardware/EvilDucky/`; not ready to
+order.** Schematic is connected by net labels. DRC: 0 unconnected, 0 parity issues; 16 errors
+(12 U1 via drill, 4 J2 hole clearance) and 3 warnings remain. ERC: 5 power-flag errors. Untested on
+hardware. PLAN.md still recommends proving firmware on an ESP32-S3-DevKitC before committing the board.
 
 ---
 
 ## Session log (newest first)
+
+### Session 3 — 2026-11-30
+**Decisions made / done:**
+- Merged PR #1 into `development`; created `feature/kicad-schematic`.
+- Entered the schematic in KiCad (39 parts) and laid out a 63.5 × 30 mm board, all parts on top,
+  antenna overhanging the top edge.
+- **4-layer board:** signals + GND fill on top/bottom, GND plane, +3V3 plane.
+- **Moved SD to GPIO38–41** (was GPIO10–13): shorter routes; GPIO39–41 are also JTAG pins.
+- Renamed USB nets to `USB_D_P/_N` and `USBC_D_P/_N` so KiCad treats them as pairs.
+- USB-A footprint is a USB 3.0 plug (Würth 692112030100); SuperSpeed pins unused.
+- Added CP2102N VBUS divider (R11 22.1k / R12 47.5k) and RSTb pull-up (R13 1k).
+- Tracks came from a custom autorouter (USB-C pair's main run by hand) — review before ordering.
+
+**Next session starts with:** the CP2102N capacitor fix, then the "Before ordering" list above.
 
 ### Session 2 — 2026-11-30
 **Decisions made:**
