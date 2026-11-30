@@ -12,10 +12,12 @@ Session Log), so there's no confusion about the current state of the code/design
 - **Project:** Custom ESP32-S3 USB Rubber Ducky ("EvilDucky"), based on CiferTech's
   open-source **EvilDuck S3** (MIT). Redrawn as my own design, not a fork.
 - **Repo:** https://github.com/Lincalibur/EvilDucky
-- **MCU:** ESP32-S3-WROOM-1 module (native USB HID + WiFi).
+- **MCU:** ESP32-S3-WROOM-1-**N16R8** module (native USB HID + WiFi; 16MB flash, 8MB PSRAM).
+  *Note:* octal PSRAM (R8) reserves GPIO35/36/37 — don't use them for I/O.
 - **Headline differentiator — dual USB:**
   - **USB-A** (board-edge male) = the **native S3 USB** (GPIO19/20) → HID / attack port.
-  - **USB-C** (opposite end) = **USB→UART bridge** (CH340K or CP2102N) for programming/debug.
+  - **USB-C** (opposite end) = **USB→UART bridge (CP2102N)** for programming/debug.
+  - **USB-A built as a standard USB-A male connector** (not board-edge gold-finger, for v1).
   - *Hard constraint:* the S3 has only ONE native USB PHY; it's committed to USB-A, so USB-C
     must go via a UART bridge, not native USB.
 - **Storage:** MicroSD slot (SPI, 3.3 V) retained + internal SPIFFS.
@@ -27,16 +29,15 @@ Session Log), so there's no confusion about the current state of the code/design
 
 ### Open / TBD decisions
 - [ ] Headline feature beyond reference (button-select payload / stealth mode / OLED / BLE).
-- [ ] WROOM module variant (flash/PSRAM, e.g. N8 vs N16R8).
-- [ ] USB bridge chip: CH340K vs CP2102N.
-- [ ] USB-A: board-edge gold-finger plug vs real USB-A connector for v1.
-- [ ] Fab/assembly house.
-- [ ] Exact BOM part numbers (pull from repo `EvilDuckS3-BOM.xls` + Phase 2).
+- [ ] Fab/assembly house (JLCPCB vs PCBWay).
+- [ ] Exact BOM part numbers (pull from repo `EvilDuckS3-BOM.xls` + finalize in KiCad).
+
+**Resolved this session:** module = N16R8; bridge = CP2102N; USB-A = standard connector.
 
 ### Current phase
-Phase 1 complete on paper (plan written). **Next: begin PCB design** — starting with the
-schematic (Phase 2 of PLAN.md). Note: PLAN.md recommends prototyping firmware on an
-ESP32-S3-DevKitC before committing the PCB.
+**Phase 2 (schematic) — started.** `hardware/SCHEMATIC_PLAN.md` drafted: full pin map + net-by-net
+plan for every block. Next: enter it into KiCad 8 and run ERC. PLAN.md still recommends proving
+firmware on an ESP32-S3-DevKitC before committing the board.
 
 ---
 
@@ -53,8 +54,12 @@ ESP32-S3-DevKitC before committing the PCB.
 - Created **PLAN.md** (phased build plan, Phases 0–8) and this **DECISIONS.md** log.
 - Decided to maintain this decision log and update it at the **end of every session**.
 - Initialized git and pushed to **https://github.com/Lincalibur/EvilDucky**.
+- Locked part choices: **ESP32-S3-WROOM-1-N16R8**, **CP2102N** bridge, **standard USB-A connector**.
+- Started Phase 2: wrote **`hardware/SCHEMATIC_PLAN.md`** — confirmed BOM, ESP32-S3 pin
+  assignment map, and net-by-net plan for power-OR, native USB, USB-C+CP2102N, auto-reset
+  (copy from DevKitC-1), SD, WS2812 LED, and buttons.
 
-**Artifacts in repo:** `PLAN.md`, `DECISIONS.md`.
+**Artifacts in repo:** `PLAN.md`, `DECISIONS.md`, `hardware/SCHEMATIC_PLAN.md`.
 
-**Next session starts with:** PCB design — begin the KiCad schematic (power-OR → LM1117,
-native USB on USB-A, USB-C + bridge + auto-reset + CC resistors, SD, LED, buttons).
+**Next session starts with:** enter `hardware/SCHEMATIC_PLAN.md` into KiCad 8, run ERC, then
+assign footprints and move to PCB layout (Phase 3). Decide the headline differentiator feature.
