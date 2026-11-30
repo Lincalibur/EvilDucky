@@ -27,6 +27,13 @@ Session Log), so there's no confusion about the current state of the code/design
 - **EDA tool:** KiCad 8. **Fab:** JLCPCB/PCBWay (TBD). **Firmware:** Arduino/ESP32 + DuckyScript.
 - **License:** MIT (keep CiferTech attribution for reused firmware).
 
+### Branch strategy (strict — never deviate)
+- Flow is **`feature/*` → `development` → `main`**, and nothing else.
+- **`main`** and **`development`** are **permanent** branches. `development` is the integration branch.
+- All merges happen via **Pull Requests** (`feature/*` → `development`, then `development` → `main`).
+- **Never commit directly to `main` or `development`**; never push any other branch shape.
+- Each feature/change gets its own `feature/<name>` branch off `development`.
+
 ### Open / TBD decisions
 - [ ] Headline feature beyond reference (button-select payload / stealth mode / OLED / BLE).
 - [ ] Fab/assembly house (JLCPCB vs PCBWay).
@@ -42,6 +49,14 @@ firmware on an ESP32-S3-DevKitC before committing the board.
 ---
 
 ## Session log (newest first)
+
+### Session 2 — 2026-11-30
+**Decisions made:**
+- Adopted a **strict branch strategy**: `feature/*` → `development` → `main`, PRs only.
+  `development` and `main` are permanent; never commit directly to them (see Current state above).
+- Created and pushed the permanent **`development`** branch.
+- This change was made on `feature/branch-strategy-docs` and PR'd into `development`
+  (first use of the new workflow).
 
 ### Session 1 — 2026-11-30
 **Decisions made:**
