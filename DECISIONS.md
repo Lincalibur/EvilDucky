@@ -39,7 +39,7 @@ Session Log), so there's no confusion about the current state of the code/design
 - [ ] Headline feature beyond reference (button-select payload / stealth mode / OLED / BLE).
 - [ ] Fab/assembly house (JLCPCB vs PCBWay).
 - [ ] Exact BOM part numbers (pull from repo `EvilDuckS3-BOM.xls` + finalize in KiCad).
-- [ ] **Before ordering:** CP2102N caps (C9 1µF → 4.7µF; add 100nF at VREGIN).
+- [x] ~~**Before ordering:** CP2102N caps (C9 1µF → 4.7µF; add 100nF at VREGIN).~~ Done in Session 4.
 - [ ] **Before ordering:** LM1117 dropout — ~4.6V in leaves ~1.3V headroom, about its worst case.
 - [ ] **Before ordering:** WS2812B-2020 on 3.3V, below many datasheets' 3.7V minimum.
 - [ ] **Before ordering:** set USB track widths for 90Ω from the fab's stackup (not tuned yet).
@@ -47,7 +47,7 @@ Session Log), so there's no confusion about the current state of the code/design
       fab's limits for U1's 0.2mm vias and J2's 0.194mm hole clearance.
 - [ ] Add power flags to clear the 5 remaining ERC errors.
 
-**Resolved this session:** module = N16R8; bridge = CP2102N; USB-A = standard connector.
+**Resolved this session:** CP2102N decoupling — C9 = 4.7µF on VDD, new C12 = 100nF on VREGIN.
 
 ### Current phase
 **Phase 2/3 — first-pass schematic and routed 4-layer PCB in `hardware/EvilDucky/`; not ready to
@@ -58,6 +58,17 @@ hardware. PLAN.md still recommends proving firmware on an ESP32-S3-DevKitC befor
 ---
 
 ## Session log (newest first)
+
+### Session 4 — 2026-12-02
+**Decisions made / done:**
+- **CP2102N decoupling fix:** C9 (`/CP_VDD`) 1µF → **4.7µF** (stays 0603; use a 10V X5R part).
+  Added **C12 100nF 0603** on `VBUS_C` (VREGIN) / GND.
+- C12 is placed right of C7, at the top edge, on the 0.6mm `VBUS_C` trace from J2. That puts it about 3mm upstream of
+  C7 rather than right at U2 pin 7, because there's no room next to the pin. It connects to GND through its own via.
+- Moved the silkscreen labels for C7 (now stacked under C12's, right of C12) and C9 (now below C9).
+- ERC/DRC unchanged: 5 ERC power-flag errors; DRC 16 errors / 3 warnings, 0 unconnected, 0 parity.
+
+**Next session starts with:** the remaining "Before ordering" list above (LM1117 dropout first).
 
 ### Session 3 — 2026-11-30
 **Decisions made / done:**

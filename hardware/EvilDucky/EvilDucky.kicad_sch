@@ -7988,7 +7988,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "4.7uF"
 			(at 340.995 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8695,6 +8695,131 @@
 			(project "EvilDucky"
 				(path "/2063daae-9ca9-5dc8-9d15-ce22a91de8c1"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "VBUS_C"
+		(shape passive)
+		(at 353.06 87.63 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "2fa1a400-1d11-4429-b07b-6cd09360956b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 353.06 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 353.06 95.25 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "7bdcc7ec-2d0b-4fbf-9067-51a34c8746d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 353.06 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 353.06 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f11fafa6-20c7-4705-90c6-78eb540aa004")
+		(property "Reference" "C12"
+			(at 353.695 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 353.695 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 354.0252 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 353.06 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53c593c3-2ed2-449b-8cd7-053e5c00faf0")
+		)
+		(pin "2"
+			(uuid "259c53c1-df46-487c-aeae-71380951bc09")
+		)
+		(instances
+			(project "EvilDucky"
+				(path "/2063daae-9ca9-5dc8-9d15-ce22a91de8c1"
+					(reference "C12")
 					(unit 1)
 				)
 			)
