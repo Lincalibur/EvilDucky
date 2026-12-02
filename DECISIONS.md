@@ -27,6 +27,12 @@ Session Log), so there's no confusion about the current state of the code/design
   power-OR (diode/ideal-diode) between the two VBUS sources.
 - **EDA tool:** KiCad 10.0.6 (installed version; files do not open in KiCad 8). **Fab:** JLCPCB/PCBWay (TBD). **Firmware:** Arduino/ESP32 + DuckyScript.
 - **License:** MIT (keep CiferTech attribution for reused firmware).
+- **Board layout (v0.1, Session 4):** 71 × 30 mm, 4 layers, all parts on top. USB-A plug at one
+  end; ESP32-S3 module at the **far end, antenna overhanging that end**; **USB-C and microSD both
+  on the bottom long edge** (SD next to the module). CiferTech credit + "EvilDucky v0.1" on the
+  **back silkscreen**.
+- **Routing:** Freerouting 2.6.0 (needs Java 25) via KiCad's Specctra DSN/SES. Both USB pairs are
+  hand-routed and locked; Freerouting does the rest.
 
 ### Branch strategy (strict — never deviate)
 - Flow is **`feature/*` → `development` → `main`**, and nothing else.
@@ -46,13 +52,19 @@ Session Log), so there's no confusion about the current state of the code/design
 - [ ] **Before ordering:** verify USB-A overhang, auto-reset vs the DevKitC-1 schematic, and the
       fab's limits for U1's 0.2mm vias and J2's 0.194mm hole clearance.
 - [ ] Add power flags to clear the 5 remaining ERC errors.
+- [ ] **Silkscreen image** for the front (waiting on the image file). Free space: front top-middle.
+- [ ] USB-A pair: D+/D− order at the plug is the reverse of the module's, so the pair swaps
+      layers right after U4 (vias) and runs ~40mm on B.Cu, referenced to the +3V3 plane. Fine for
+      12 Mbps USB FS; review when tuning 90Ω.
 
-**Resolved this session:** CP2102N decoupling — C9 = 4.7µF on VDD, new C12 = 100nF on VREGIN.
+**Resolved this session:** CP2102N decoupling (C9 = 4.7µF, new C12 = 100nF on VREGIN); new layout
+(module at far end, USB-C + SD on bottom edge); CiferTech credit on back silkscreen.
 
 ### Current phase
-**Phase 2/3 — first-pass schematic and routed 4-layer PCB in `hardware/EvilDucky/`; not ready to
-order.** Schematic is connected by net labels. DRC: 0 unconnected, 0 parity issues; 16 errors
-(12 U1 via drill, 4 J2 hole clearance) and 3 warnings remain. ERC: 5 power-flag errors. Untested on
+**Phase 2/3 — schematic and re-laid-out, fully routed 4-layer PCB (v0.1) in `hardware/EvilDucky/`;
+not ready to order.** Schematic is connected by net labels. DRC: 0 unconnected, 0 parity issues;
+16 errors (12 U1 via drill, 4 J2 hole clearance — both footprint-vs-fab-limit questions) and 3
+warnings (U1 silk near the edge ×2, U1 library mismatch) remain. ERC: 5 power-flag errors. Untested on
 hardware. PLAN.md still recommends proving firmware on an ESP32-S3-DevKitC before committing the board.
 
 ---
@@ -67,8 +79,25 @@ hardware. PLAN.md still recommends proving firmware on an ESP32-S3-DevKitC befor
   C7 rather than right at U2 pin 7, because there's no room next to the pin. It connects to GND through its own via.
 - Moved the silkscreen labels for C7 (now stacked under C12's, right of C12) and C9 (now below C9).
 - ERC/DRC unchanged: 5 ERC power-flag errors; DRC 16 errors / 3 warnings, 0 unconnected, 0 parity.
+- Opened PR #2 (`feature/kicad-schematic` → `development`); held the merge for a layout pass.
+- **Re-laid out the board** (all tracks ripped up and re-routed):
+  - Board 63.5 → **71 mm** long. ESP32-S3 module rotated to the far end, antenna out past the end.
+  - The module's USB pins now face the top edge and its SD/UART pins the bottom edge, so the USB-A
+    pair runs along the top and **USB-C + SD both sit on the bottom edge** (USB-C on the top edge
+    would have blocked the USB-A pair).
+  - CP2102N cluster above USB-C; auto-reset transistors left of it; LED cluster top-middle;
+    buttons along the bottom-left; EN RC + 3V3 decoupling in the strip above the module.
+  - Installed **Freerouting 2.6.0 + Temurin JRE 25** (21 was too old). DSN tweaks before routing:
+    drop the F/B GND pours from the DSN, and route GND/+3V3/V5/VBUS at 0.3mm.
+  - Hand-routed + locked both USB pairs first (USB-A: layer swap after U4, B.Cu run; USB-C: A-side
+    pair straight up to U2, B-side pads joined under the connector).
+  - Result: 0 unconnected, no new DRC errors. All reference labels on silkscreen and clear of
+    pads (5 were previously on F.Fab).
+- Added **CiferTech credit** to the back silkscreen ("Based on EvilDuck S3 by CiferTech",
+  "github.com/cifertech/EvilDuck (MIT License)") and to README.md. Moved "EvilDucky v0.1" to the back.
 
-**Next session starts with:** the remaining "Before ordering" list above (LM1117 dropout first).
+**Next session starts with:** add the front silkscreen image (needs the file), review the new
+layout in the KiCad GUI, then the remaining "Before ordering" list (LM1117 dropout first).
 
 ### Session 3 — 2026-11-30
 **Decisions made / done:**
