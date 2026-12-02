@@ -7260,6 +7260,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 86.36 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7d6fca37-7d1e-59f6-a7fd-9a978b570f86")
 		)
@@ -7331,6 +7342,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 327.66 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 327.66 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7525,6 +7547,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 177.8 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de7c4433-92a4-5c87-9da4-ad151187ef5a")
 		)
@@ -7595,6 +7628,17 @@
 			)
 		)
 		(property "Description" "Micro SD Card Socket with card detection pins"
+			(at 144.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114218"
 			(at 144.78 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -7701,6 +7745,17 @@
 			)
 		)
 		(property "Description" "USB to UART master bridge, QFN-28"
+			(at 375.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C964632"
 			(at 375.92 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -7871,6 +7926,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 246.38 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "744cf10c-ecad-58d3-80e5-7b1ce5319d0f")
 		)
@@ -7941,6 +8007,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 223.52 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C231329"
 			(at 223.52 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -8032,6 +8109,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C19666"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab7d3cf5-2721-5d3f-aa30-39d656fc8710")
 		)
@@ -8101,6 +8189,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 213.36 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
 			(at 213.36 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8184,6 +8283,17 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 231.14 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C965555"
 			(at 231.14 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8279,6 +8389,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 320.04 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c3a35fb3-6ddf-546b-9e24-cf097e8128e3")
 		)
@@ -8352,6 +8473,17 @@
 			)
 		)
 		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+			(at 55.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20526"
 			(at 55.88 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8444,6 +8576,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 35.56 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "24fcec3f-85ca-5483-871f-8535718bfa9b")
 		)
@@ -8515,6 +8658,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 99.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
 			(at 99.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8604,6 +8758,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23061"
+			(at 345.44 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a1b0b56a-ec4e-5a2c-9d40-269f12b62a9c")
 		)
@@ -8675,6 +8840,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 314.96 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1779"
 			(at 314.96 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8810,6 +8986,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 353.06 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "53c593c3-2ed2-449b-8cd7-053e5c00faf0")
 		)
@@ -8879,6 +9066,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 187.96 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 187.96 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -8970,6 +9168,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 228.6 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a441621-e68a-5f85-a814-c4a3cb18c097")
 		)
@@ -9040,6 +9249,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 223.52 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C231329"
 			(at 223.52 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -9133,6 +9353,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C20526"
+			(at 55.88 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e3aab4d9-8304-50af-97fa-fc48fd76e494")
 		)
@@ -9205,6 +9436,17 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 287.02 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C3020560"
 			(at 287.02 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9339,6 +9581,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2480"
+			(at 137.16 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c8bb879c-0574-5395-b1ce-d6890c373952")
 		)
@@ -9410,6 +9663,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 86.36 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 86.36 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9493,6 +9757,17 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+			(at 177.8 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
 			(at 177.8 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9596,6 +9871,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 182.88 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4e3f53ea-e202-5973-8a9b-0e3b3afc048e")
 		)
@@ -9677,6 +9963,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 99.06 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "629e3ede-f8dc-5b5d-9c2f-f5bb2d2db10a")
 		)
@@ -9746,6 +10043,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 35.56 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 35.56 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9837,6 +10145,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 248.92 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "575571ce-2ccc-5ff3-9933-c5284897beb4")
 		)
@@ -9907,6 +10226,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 223.52 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C231329"
 			(at 223.52 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9996,6 +10326,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 86.36 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b419279-cfa0-59b5-8616-f2324972c673")
 		)
@@ -10065,6 +10406,17 @@
 			)
 		)
 		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+			(at 55.88 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2913202"
 			(at 55.88 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10272,6 +10624,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2866035"
+			(at 203.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "89da84b7-990b-5936-bdb5-2fafcbf5c8f1")
 		)
@@ -10346,6 +10709,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 177.8 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 177.8 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -10435,6 +10809,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2480"
+			(at 137.16 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f832d703-dcd2-59d7-90e8-c420bc98c058")
 		)
@@ -10504,6 +10889,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 325.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 325.12 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10593,6 +10989,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 332.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a3e12d1-3dc8-5166-a00f-726f0947e728")
 		)
@@ -10662,6 +11069,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 345.44 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1730883"
 			(at 345.44 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10743,6 +11161,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 165.1 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 165.1 48.26 0)
 			(hide yes)
 			(show_name no)

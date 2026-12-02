@@ -44,7 +44,9 @@ Session Log), so there's no confusion about the current state of the code/design
 ### Open / TBD decisions
 - [ ] Headline feature beyond reference (button-select payload / stealth mode / OLED / BLE).
 - [ ] Fab/assembly house (JLCPCB vs PCBWay).
-- [ ] Exact BOM part numbers (pull from repo `EvilDuckS3-BOM.xls` + finalize in KiCad).
+- [x] ~~Exact BOM part numbers~~ — `LCSC` field on every symbol and footprint (Session 4) except
+      J1: the Würth USB-A plug isn't on LCSC, so it's hand-soldered (not assembled by JLC).
+- [ ] JLC stock: J2 (USB4105, C3020560) and D3 (WS2812B-2020, C965555) showed low/zero stock.
 - [x] ~~**Before ordering:** CP2102N caps (C9 1µF → 4.7µF; add 100nF at VREGIN).~~ Done in Session 4.
 - [ ] **Before ordering:** LM1117 dropout — ~4.6V in leaves ~1.3V headroom, about its worst case.
 - [ ] **Before ordering:** WS2812B-2020 on 3.3V, below many datasheets' 3.7V minimum.
@@ -104,6 +106,12 @@ hardware. PLAN.md still recommends proving firmware on an ESP32-S3-DevKitC befor
   by scanning for the least overlap with holes/vias. It's a KiCad group named
   "Skull logo (back silk)", so it moves as one piece.
 - Back credit block centred at x=136; URL line reduced to 0.8 mm text so the image fits beside it.
+- **JLCPCB fab files** generated in `hardware/EvilDucky/fab/` (untracked): Gerber zip (4-layer,
+  Protel names, Excellon PTH/NPTH), BOM and CPL in JLC format, for a first quote.
+- **LCSC part numbers** added as an `LCSC` field to 39 schematic symbols and their PCB footprints
+  (parity clean). Notable picks: U2 CP2102N-A02-GQFN28**R** C964632 (the non-R C1550553 had no
+  stock), U3 TI LM1117MPX-3.3 C2866035 (kept over the cheaper AMS1117 C6186 because of the dropout
+  concern), J2 C3020560, J3 C114218, U1 C2913202, SW C231329. J1 left blank (hand-solder).
 
 **Next session starts with:** review the new layout in the KiCad GUI, then the remaining
 "Before ordering" list (LM1117 dropout first).

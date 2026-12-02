@@ -151,6 +151,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "522c2528-2a45-4768-9960-c5304db62221")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/d7a6e897-9e66-5de4-9965-b6edc4f39075")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -300,6 +311,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb2d3b64-1b10-45a7-9a90-b15c2f99b9f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/f43888a3-42d4-5287-a446-3c8f7a70c1e7")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -446,6 +468,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C20526"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87cbb101-de43-449d-bc1b-78b0ac94ac55")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -818,6 +851,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C19666"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa90e772-5a90-412e-98b5-78fb0cd2a416")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/341a33b9-a392-58f0-96a1-c162d445f13d")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -964,6 +1008,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C20526"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f44b8b1-abf3-433a-a5af-bedec12c1150")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1336,6 +1391,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dca77ca4-fab4-4a93-8026-e5ffdacd8381")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/42ccd27f-10b9-5d69-912a-fe25a45d0640")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -1482,6 +1548,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa85d4bf-b023-425a-b83f-75d900ceceac")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -1634,6 +1711,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c67b6922-8d04-4832-b6ea-cee3f706e3e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/d1e96dc6-a0f0-5d4f-8eac-d7e31245a837")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -1772,6 +1860,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C114218"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29b70b14-fc01-41bc-a429-6f9b4e2a41f7")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2554,6 +2653,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C231329"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f31114b-d21e-40c6-9327-07b9ae7b4475")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/1ebeb5c9-e552-5834-8534-6b476f56c50c")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -2810,6 +2920,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1779"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6799d677-5d58-4b4f-a632-ef29c6e9ba1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/4f252a54-eb33-52d0-ac34-a587ac54ad45")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -2956,6 +3077,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e1dbcce-74aa-45aa-883a-ed3f0d706cf3")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -3302,6 +3434,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "869adbe5-0293-442e-a168-db92c9cb2b77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/9a4c4ff8-1993-55a3-a55f-182923d1dc9b")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -3451,6 +3594,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2928c952-0bc9-4a0f-9a87-710d620c27d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/f11fafa6-20c7-4705-90c6-78eb540aa004")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -3597,6 +3751,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C964632"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6ae6388-58d7-4f57-bfb7-2eaddc8e83b6")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4291,6 +4456,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23138"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f22fd0b2-ff34-4e70-b4ee-77ace817fb82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/38e6edb9-985e-59bb-bfdc-f1c4c3136c4a")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -4429,6 +4605,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C231329"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6e20e02-66ff-4113-ace6-e1c4749c523e")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4688,6 +4875,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "301a9d29-97f1-450a-a0c0-89f2e117cc82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/762f8b7d-a9fd-5130-bb47-539c98f5a193")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -4834,6 +5032,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb22e604-4df6-44ef-ae94-47c951fd0f73")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4986,6 +5195,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23186"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c17b7f1d-7c73-4b89-aeeb-cd71142fe80a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/3caafebe-f807-52a7-9612-4287b5c0ba04")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -5135,6 +5355,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7873dc97-35ef-4047-a8d3-39418914e66f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/54a5c58f-5cf4-5d38-8583-921f0fb4e467")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -5275,6 +5506,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C3020560"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eace29f0-806b-4512-98b8-492720495bac")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5624,6 +5866,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fa13914-983f-46d6-956f-96c587ba5d53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/7c9ddcae-62f4-5849-9d0b-e664d492fc4c")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -5764,6 +6017,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2913202"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f4cc4b7-c07d-4bc3-b3c7-25274eca9755")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -6590,6 +6854,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2866035"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78ecc3dd-88fa-4a39-90c2-2a0f1f591bf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/d1d8b552-4e66-5306-be0f-bb3055bdd648")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -6855,6 +7130,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08249f37-7202-437d-a596-2d58ca985ff8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/ca6523ca-a604-58c6-a16d-e80027f7a6f4")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -7001,6 +7287,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7122b5f-8647-49c3-b17a-c106ef59f701")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7153,6 +7450,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12fa95ce-d22f-4bce-adf0-d438c0737c68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/1ceca315-b03c-5ee9-b9c3-bbc55f34904c")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -7302,6 +7610,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23061"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c77cdcc-9ee9-4177-9e80-244daabdd56d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/4d2383bc-a530-5e61-8e5a-520d19de2cc0")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -7440,6 +7759,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3855aada-40ce-4c44-b082-1911d1469df5")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7709,6 +8039,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C231329"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac1994d2-8a95-4148-b361-7f2b155e0a48")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8388,6 +8729,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7e73617-3940-44f2-a555-985398358fcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/0b2613ce-54af-5354-8238-7066ef155634")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -8526,6 +8878,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C965555"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da21a627-9387-42a6-b009-5eb54e6b6f8c")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -8810,6 +9173,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11705ab4-5240-4249-a378-10237fc167c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/69065fa1-7e06-523c-b4b5-efb07e07536b")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -8956,6 +9330,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C1730883"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d73e4fb1-36c5-4ed4-bac5-a192d441105d")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9108,6 +9493,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "588382a4-c48b-4d42-8028-a438b63c4b4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/a316b78a-fa59-59e7-8b80-955125a358de")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -9246,6 +9642,17 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8f3f59c-a7e6-4951-8be5-255641eaf544")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9526,6 +9933,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64d0e6ce-395e-4d68-b674-d84777e11014")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/5177529a-f126-5a22-b738-c3b967dfdec3")
 		(sheetname "/")
 		(sheetfile "EvilDucky.kicad_sch")
@@ -9672,6 +10090,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "631b5a57-1273-4819-9cfd-74686e10cd3b")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
