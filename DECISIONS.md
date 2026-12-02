@@ -30,7 +30,7 @@ Session Log), so there's no confusion about the current state of the code/design
 - **Board layout (v0.1, Session 4):** 71 × 30 mm, 4 layers, all parts on top. USB-A plug at one
   end; ESP32-S3 module at the **far end, antenna overhanging that end**; **USB-C and microSD both
   on the bottom long edge** (SD next to the module). CiferTech credit + "EvilDucky v0.1" on the
-  **back silkscreen**.
+  **back silkscreen**, plus a **skull image** (from the user's SVG) on the back at the USB-A end.
 - **Routing:** Freerouting 2.6.0 (needs Java 25) via KiCad's Specctra DSN/SES. Both USB pairs are
   hand-routed and locked; Freerouting does the rest.
 
@@ -52,7 +52,8 @@ Session Log), so there's no confusion about the current state of the code/design
 - [ ] **Before ordering:** verify USB-A overhang, auto-reset vs the DevKitC-1 schematic, and the
       fab's limits for U1's 0.2mm vias and J2's 0.194mm hole clearance.
 - [ ] Add power flags to clear the 5 remaining ERC errors.
-- [ ] **Silkscreen image** for the front (waiting on the image file). Free space: front top-middle.
+- [x] ~~Silkscreen image~~ — skull on the back silkscreen (25 × 17.4 mm). Check how vias under it
+      print with the chosen fab (silk is clipped at any untented via).
 - [ ] USB-A pair: D+/D− order at the plug is the reverse of the module's, so the pair swaps
       layers right after U4 (vias) and runs ~40mm on B.Cu, referenced to the +3V3 plane. Fine for
       12 Mbps USB FS; review when tuning 90Ω.
@@ -96,8 +97,16 @@ hardware. PLAN.md still recommends proving firmware on an ESP32-S3-DevKitC befor
 - Added **CiferTech credit** to the back silkscreen ("Based on EvilDuck S3 by CiferTech",
   "github.com/cifertech/EvilDuck (MIT License)") and to README.md. Moved "EvilDucky v0.1" to the back.
 
-**Next session starts with:** add the front silkscreen image (needs the file), review the new
-layout in the KiCad GUI, then the remaining "Before ordering" list (LM1117 dropout first).
+- **Skull image (user's SVG, potrace line art):** too thin for silkscreen at any size that fits
+  (strokes are 0.5% of the width, so the front's ~12 × 6 mm spot gives ~0.02 mm lines). Placed on
+  the **back at the USB-A end, 25 mm tall × 17.4 mm wide**, mirrored to read correctly from the
+  back. Strokes thickened by 0.045 mm per side to ~0.18 mm (fab minimum ~0.15 mm). Position chosen
+  by scanning for the least overlap with holes/vias. It's a KiCad group named
+  "Skull logo (back silk)", so it moves as one piece.
+- Back credit block centred at x=136; URL line reduced to 0.8 mm text so the image fits beside it.
+
+**Next session starts with:** review the new layout in the KiCad GUI, then the remaining
+"Before ordering" list (LM1117 dropout first).
 
 ### Session 3 — 2026-11-30
 **Decisions made / done:**
