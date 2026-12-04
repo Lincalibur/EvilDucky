@@ -1,0 +1,6 @@
+# KiCad per-user state, locks, backups and local history
+*.kicad_prl
+~*.lck
+*-backups/
+fp-info-cache
+.history/
