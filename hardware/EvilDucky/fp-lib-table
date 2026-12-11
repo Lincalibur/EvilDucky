@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "EvilDucky") (type "KiCad") (uri "${KIPRJMOD}/EvilDucky.pretty") (options "") (descr "EvilDucky project footprints"))
+)

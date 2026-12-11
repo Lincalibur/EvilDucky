@@ -18,6 +18,7 @@ Session Log), so there's no confusion about the current state of the code/design
   - **USB-A** (board-edge male) = the **native S3 USB** (GPIO19/20) → HID / attack port.
   - **USB-C** (opposite end) = **USB→UART bridge (CP2102N)** for programming/debug.
   - **USB-A built as a standard USB-A male connector** (not board-edge gold-finger, for v1).
+    Session 5: now a **USB 2.0 plug, SHOU HAN AM 180 (LCSC C2681564)**, SMT mid-mount — JLC can assemble it.
   - *Hard constraint:* the S3 has only ONE native USB PHY; it's committed to USB-A, so USB-C
     must go via a UART bridge, not native USB.
 - **Storage:** MicroSD slot (SPI, 3.3 V) retained + internal SPIFFS. SD pins: CS=GPIO41,
@@ -27,10 +28,13 @@ Session Log), so there's no confusion about the current state of the code/design
   power-OR (diode/ideal-diode) between the two VBUS sources.
 - **EDA tool:** KiCad 10.0.6 (installed version; files do not open in KiCad 8). **Fab:** JLCPCB/PCBWay (TBD). **Firmware:** Arduino/ESP32 + DuckyScript.
 - **License:** MIT (keep CiferTech attribution for reused firmware).
-- **Board layout (v0.1, Session 4):** 71 × 30 mm, 4 layers, all parts on top. USB-A plug at one
-  end; ESP32-S3 module at the **far end, antenna overhanging that end**; **USB-C and microSD both
-  on the bottom long edge** (SD next to the module). CiferTech credit + "EvilDucky v0.1" on the
-  **back silkscreen**, plus a **skull image** (from the user's SVG) on the back at the USB-A end.
+- **Board layout (v0.1, Session 5): key-shaped**, 4 layers, all parts on top. Head 36 x 26 mm with
+  3 mm top chamfers; 45-degree shoulders down to an 18 mm wide shaft; overall 62 mm tall, plus the
+  antenna (6 mm) above and the USB-A plug below. **USB-A plug at the tip of the shaft.** Head: ESP32-S3
+  module top-left, antenna overhanging the top edge; CP2102N cluster top-right; **USB-C on the head's
+  right edge**; buttons + auto-reset transistors in a row under the module; LED/pull-ups in a second
+  row. Shaft: **microSD (card enters from the shaft's left edge)**, then LDO + power-OR diodes, then
+  USBLC6 + caps, then the plug. Back silk: credit text on the head, **skull on the shaft**.
 - **Routing:** Freerouting 2.6.0 (needs Java 25) via KiCad's Specctra DSN/SES. Both USB pairs are
   hand-routed and locked; Freerouting does the rest.
 
@@ -44,12 +48,13 @@ Session Log), so there's no confusion about the current state of the code/design
 ### Open / TBD decisions
 - [ ] Headline feature beyond reference (button-select payload / stealth mode / OLED / BLE).
 - [ ] Fab/assembly house (JLCPCB vs PCBWay).
-- [x] ~~Exact BOM part numbers~~ — `LCSC` field on every symbol and footprint (Session 4) except
-      J1: the Würth USB-A plug isn't on LCSC, so it's hand-soldered (not assembled by JLC).
+- [x] ~~Exact BOM part numbers~~ — `LCSC` field on every symbol and footprint, J1 included (C2681564, Session 5).
 - [ ] JLC stock: J2 (USB4105, C3020560) and D3 (WS2812B-2020, C965555) showed low/zero stock.
-- [ ] **J1 sourcing (decide when ordering):** Würth 692112030100 isn't on LCSC and I can't hand-solder.
-      Options: JLC Global Sourcing / Pre-order for 692112030100, consign it via JLC Parts Manager,
-      or switch the footprint to an LCSC USB 2.0 plug (C319178 / C2681564) and re-route that end.
+- [x] ~~J1 sourcing~~ — switched from the Würth USB 3.0 plug (not on LCSC) to the USB 2.0 **SHOU HAN AM 180,
+      C2681564** (Session 5). The S3 only does 12 Mbps USB FS, so the USB 3.0 contacts were unused anyway.
+- [ ] **Before ordering:** check J1's rotation/position in JLC's assembly preview (footprint came from
+      LCSC's EasyEDA library via easyeda2kicad; CPL rotation 0). Its STEP model was misaligned, so the
+      footprint uses the WRL model.
 - [x] ~~**Before ordering:** CP2102N caps (C9 1µF → 4.7µF; add 100nF at VREGIN).~~ Done in Session 4.
 - [ ] **Before ordering:** LM1117 dropout — ~4.6V in leaves ~1.3V headroom, about its worst case.
 - [ ] **Before ordering:** WS2812B-2020 on 3.3V, below many datasheets' 3.7V minimum.
@@ -59,15 +64,16 @@ Session Log), so there's no confusion about the current state of the code/design
 - [ ] Add power flags to clear the 5 remaining ERC errors.
 - [x] ~~Silkscreen image~~ — skull on the back silkscreen (25 × 17.4 mm). Check how vias under it
       print with the chosen fab (silk is clipped at any untented via).
-- [ ] USB-A pair: D+/D− order at the plug is the reverse of the module's, so the pair swaps
-      layers right after U4 (vias) and runs ~40mm on B.Cu, referenced to the +3V3 plane. Fine for
-      12 Mbps USB FS; review when tuning 90Ω.
+- [ ] USB-A pair (key layout): autorouted, not hand-routed, ~45 mm from the module down the shaft,
+      partly on B.Cu. Fine for 12 Mbps USB FS; review coupling/length when tuning 90Ω.
+- [x] ~~Fab files stale~~ — Gerbers/drill/CPL regenerated for the key board (36.1 x 62.1 mm) in Session 5; BOM unchanged (same 40 parts, LCSC fields checked).
+- [ ] 7 reference labels (C9, J1, R10, R12, R13, U2, U4) didn't fit on silk in the key layout and
+      are on F.Fab; several others sit under their part bodies.
 
-**Resolved this session:** CP2102N decoupling (C9 = 4.7µF, new C12 = 100nF on VREGIN); new layout
-(module at far end, USB-C + SD on bottom edge); CiferTech credit on back silkscreen.
+**Resolved this session:** board re-shaped as a key (user's outline, shrunk to fit) and fully re-laid out + re-routed.
 
 ### Current phase
-**Phase 2/3 — schematic and re-laid-out, fully routed 4-layer PCB (v0.1) in `hardware/EvilDucky/`;
+**Phase 2/3 — schematic and key-shaped, fully routed 4-layer PCB (v0.1) in `hardware/EvilDucky/`;
 not ready to order.** Schematic is connected by net labels. DRC: 0 unconnected, 0 parity issues;
 16 errors (12 U1 via drill, 4 J2 hole clearance — both footprint-vs-fab-limit questions) and 3
 warnings (U1 silk near the edge ×2, U1 library mismatch) remain. ERC: 5 power-flag errors. Untested on
@@ -76,6 +82,36 @@ hardware. PLAN.md still recommends proving firmware on an ESP32-S3-DevKitC befor
 ---
 
 ## Session log (newest first)
+
+### Session 5 — 2026-12-11
+**Decisions made / done:**
+- **Board shape changed to a key** (user drew the outline; I resized it to the minimum that fits).
+  Old rectangle deleted first; user's drawn key was ~35 x 60 mm head+shaft and too big/loose.
+- Placement driven by U1's pin sides: USB-A pins (13/14) bottom-left -> plug at the shaft tip; SD
+  pins (31-34) bottom-right -> SD in the shaft, rotated so its pad order matches with no crossings;
+  UART pins (36/37) mid-right -> CP2102N beside the module, rotated 90 so UART faces U1 and USB faces J2.
+- USB-C moved to the head's right edge (opening right). SD card opening on the shaft's left edge.
+- Head widened 34 -> 36 mm to give the CP2102N cluster room (first route left RTS/U0RXD unrouted).
+- All tracks ripped up and re-routed with Freerouting (all nets incl. both USB pairs; no hand
+  routes this time). DSN boundary inset 0.3 mm so tracks keep the 0.5 mm edge clearance.
+- Result: 0 unconnected, 0 parity; DRC unchanged from Session 4 (16 errors: U1 0.2 mm vias x12,
+  J2 hole clearance x4; warnings: U1 silk at edge x2, U1 lib mismatch). Zones follow the new outline.
+- Back silk: credit text moved to the head, skull moved to the shaft.
+
+- Regenerated Gerbers, drill files and CPL for the key board; BOM unchanged.
+- **J1 → USB 2.0 plug SHOU HAN AM 180 (LCSC C2681564)** so JLC can assemble the whole board.
+  Footprint + 3D model pulled from LCSC's EasyEDA library with `easyeda2kicad` into a new project
+  library `EvilDucky.pretty` / `EvilDucky.3dshapes` (project `fp-lib-table`). Shell pads renamed SH.
+  It's mid-mount: board edge 3.31 mm in front of the pads, shell overhangs 15.7 mm (Würth: 15.8).
+  Pin order checked against the Würth plug (VBUS on the same side). Schematic: J1 now `Connector:USB_A`;
+  labels moved to the new pins; the 5 USB 3.0 no-connects removed.
+- Its shell tabs sit 0.2 mm from the edge by design, so Board Setup's copper-to-edge floor is now
+  0.15 mm and `EvilDucky.kicad_dru` enforces 0.5 mm everywhere except J1 (tested: a part moved near
+  the edge is still flagged).
+- Re-routed only the plug end. DRC/ERC unchanged (16 errors, 3 warnings / 5 power-flag errors);
+  0 unconnected, 0 parity. Gerbers, drill, CPL and BOM regenerated.
+
+**Next session starts with:** commit on `feature/kicad-schematic` (PR #2), then a JLC quote.
 
 ### Session 4 — 2026-12-02
 **Decisions made / done:**

@@ -1,0 +1,11 @@
+(version 1)
+
+# Board-wide copper-to-edge clearance. (Board Setup's floor is 0.15 mm only so the J1 rule below can apply.)
+(rule "Copper to board edge"
+	(constraint edge_clearance (min 0.5mm)))
+
+# The USB-A plug (J1, SHOU HAN AM 180) is mid-mount: its shell tabs sit 0.2 mm from the board
+# edge by design (LCSC footprint). Allow that for J1 only. Later rules take precedence.
+(rule "J1 USB-A plug at board edge"
+	(constraint edge_clearance (min 0.15mm))
+	(condition "A.Reference == 'J1'"))

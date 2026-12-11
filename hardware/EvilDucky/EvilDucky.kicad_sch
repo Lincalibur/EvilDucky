@@ -410,7 +410,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB3_A"
+		(symbol "Connector:USB_A"
 			(pin_names
 				(offset 1.016)
 			)
@@ -420,7 +420,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at -10.16 15.24 0)
+				(at -5.08 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -430,19 +430,19 @@
 					(justify left)
 				)
 			)
-			(property "Value" "USB3_A"
-				(at 10.16 15.24 0)
+			(property "Value" "USB_A"
+				(at -5.08 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
-				(at 3.81 2.54 0)
+				(at 3.81 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -453,7 +453,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 3.81 2.54 0)
+				(at 3.81 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -463,7 +463,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 3.0 A connector"
+			(property "Description" "USB Type A connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -474,7 +474,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "usb universal serial bus"
+			(property "ki_keywords" "connector USB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -485,7 +485,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "USB3*"
+			(property "ki_fp_filters" "USB*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -496,177 +496,10 @@
 					)
 				)
 			)
-			(symbol "USB3_A_0_0"
+			(symbol "USB_A_0_1"
 				(rectangle
-					(start -9.144 8.636)
-					(end -5.08 -3.81)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -7.874 7.366)
-					(end -6.604 -2.286)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -6.35 5.334)
-					(end -6.096 4.572)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -6.35 3.556)
-					(end -6.096 2.794)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -6.35 1.778)
-					(end -6.096 1.016)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -6.35 0)
-					(end -6.096 -0.762)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.794 -15.24)
-					(end -2.286 -14.224)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.254 -15.24)
-					(end 0.254 -14.224)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 10.414)
-					(end 9.144 9.906)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 5.334)
-					(end 9.144 4.826)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 2.794)
-					(end 9.144 2.286)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -2.286)
-					(end 9.144 -2.794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -4.826)
-					(end 9.144 -5.334)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -9.906)
-					(end 9.144 -10.414)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -12.446)
-					(end 9.144 -12.954)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USB3_A_0_1"
-				(rectangle
-					(start -10.16 13.97)
-					(end 10.16 -15.24)
+					(start -5.08 -7.62)
+					(end 5.08 7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -675,10 +508,8 @@
 						(type background)
 					)
 				)
-			)
-			(symbol "USB3_A_1_1"
 				(circle
-					(center -2.54 1.143)
+					(center -3.81 2.159)
 					(radius 0.635)
 					(stroke
 						(width 0.254)
@@ -690,55 +521,31 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 4.318) (xy 0 6.858) (xy 1.27 4.318) (xy -1.27 4.318)
+						(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
 					)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type outline)
+						(type none)
 					)
 				)
 				(polyline
 					(pts
-						(xy 0 -2.032) (xy 2.54 0.508) (xy 2.54 1.778)
+						(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
 					)
 					(stroke
-						(width 0.508)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 -3.302) (xy -2.54 -0.762) (xy -2.54 0.508)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.842) (xy 0 4.318)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -5.842)
-					(radius 1.27)
+				(rectangle
+					(start -1.524 4.826)
+					(end -4.318 5.334)
 					(stroke
 						(width 0)
 						(type default)
@@ -748,8 +555,19 @@
 					)
 				)
 				(rectangle
-					(start 1.905 1.778)
-					(end 3.175 3.048)
+					(start -1.27 4.572)
+					(end -4.572 5.842)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.635 3.429)
+					(radius 0.381)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -758,8 +576,89 @@
 						(type outline)
 					)
 				)
+				(rectangle
+					(start -0.127 -7.62)
+					(end 0.127 -6.858)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.254 1.27)
+					(end -0.508 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 5.08 4.953)
+					(end 4.318 5.207)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 -0.127)
+					(end 4.318 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 -2.667)
+					(end 4.318 -2.413)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_A_1_1"
+				(polyline
+					(pts
+						(xy -1.905 2.159) (xy 0.635 2.159)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin power_in line
-					(at 12.7 10.16 180)
+					(at 7.62 5.08 180)
 					(length 2.54)
 					(name "VBUS"
 						(effects
@@ -777,7 +676,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 12.7 5.08 180)
+					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name "D-"
 						(effects
@@ -795,7 +694,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 12.7 2.54 180)
+					(at 7.62 0 180)
 					(length 2.54)
 					(name "D+"
 						(effects
@@ -813,7 +712,7 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -17.78 90)
+					(at 0 -10.16 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -830,100 +729,10 @@
 						)
 					)
 				)
-				(pin output line
-					(at 12.7 -2.54 180)
-					(length 2.54)
-					(name "SSRX-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 -5.08 180)
-					(length 2.54)
-					(name "SSRX+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin passive line
-					(at -2.54 -17.78 90)
+					(at -2.54 -10.16 90)
 					(length 2.54)
-					(name "DRAIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 12.7 -10.16 180)
-					(length 2.54)
-					(name "SSTX-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 12.7 -12.7 180)
-					(length 2.54)
-					(name "SSTX+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -17.78 90)
-					(length 2.54)
-					(name "SHIELD"
+					(name "Shield"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5171,10 +4980,6 @@
 		(uuid "583ce0ff-057d-5d58-bd24-60f3981066b8")
 	)
 	(no_connect
-		(at 149.86 127)
-		(uuid "5cf3b988-bacc-53b1-9507-78ba959b24ab")
-	)
-	(no_connect
 		(at 71.12 45.72)
 		(uuid "5ea7b0be-cfe3-50c2-ade2-a8eefcc558aa")
 	)
@@ -5251,10 +5056,6 @@
 		(uuid "cc18eea8-a197-5ab0-ad1e-1408ae960022")
 	)
 	(no_connect
-		(at 149.86 119.38)
-		(uuid "ce475f00-d3a3-5da3-b81e-cbc76bafcb56")
-	)
-	(no_connect
 		(at 40.64 63.5)
 		(uuid "d1bb3f10-7704-5921-9bfc-3b0e1a9abaf7")
 	)
@@ -5265,14 +5066,6 @@
 	(no_connect
 		(at 388.62 68.58)
 		(uuid "d83bd3c1-1569-59a3-b6ab-94e083ef143a")
-	)
-	(no_connect
-		(at 149.86 116.84)
-		(uuid "d97a52ce-ad28-55da-8d31-1236554f9b05")
-	)
-	(no_connect
-		(at 149.86 124.46)
-		(uuid "e6292207-8ce9-5dac-8a36-da9b16a53bca")
 	)
 	(no_connect
 		(at 40.64 50.8)
@@ -5855,7 +5648,7 @@
 		(uuid "b937973b-4ee4-5323-8d90-7e06e2744d51")
 	)
 	(label "USB_D_N"
-		(at 149.86 109.22 0)
+		(at 149.86 111.76 0)
 		(effects
 			(font
 				(size 1 1)
@@ -5875,7 +5668,7 @@
 		(uuid "c670c250-fcf6-5ad4-ab92-9f1df6b2d2aa")
 	)
 	(label "USB_D_P"
-		(at 149.86 111.76 0)
+		(at 149.86 109.22 0)
 		(effects
 			(font
 				(size 1 1)
@@ -6516,7 +6309,7 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 137.16 132.08 270)
+		(at 142.24 119.38 270)
 		(effects
 			(font
 				(size 1 1)
@@ -6525,7 +6318,7 @@
 		)
 		(uuid "93dddb6b-b566-55a7-9a39-df70920f5da8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 132.08 0)
+			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6712,28 +6505,7 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 134.62 132.08 270)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "ade36039-b6a6-5a81-af5e-a3992b017990")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.62 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
+	
 	(global_label "GND"
 		(shape passive)
 		(at 86.36 41.91 270)
@@ -6956,7 +6728,7 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 132.08 132.08 270)
+		(at 139.7 119.38 270)
 		(effects
 			(font
 				(size 1 1)
@@ -6965,7 +6737,7 @@
 		)
 		(uuid "df3ca860-f19f-5683-94f3-3c087172eac8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 132.08 0)
+			(at 139.7 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7379,8 +7151,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB3_A")
-		(at 137.16 114.3 0)
+		(lib_id "Connector:USB_A")
+		(at 142.24 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7390,7 +7162,7 @@
 		(dnp no)
 		(uuid "08c27e80-82ad-5599-87b5-ffe3f19da57f")
 		(property "Reference" "J1"
-			(at 127 99.06 0)
+			(at 137.16 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7401,18 +7173,18 @@
 			)
 		)
 		(property "Value" "USB-A male"
-			(at 147.32 99.06 0)
+			(at 137.16 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB3_A_Plug_Wuerth_692112030100_Horizontal"
-			(at 140.97 111.76 0)
+		(property "Footprint" "EvilDucky:USB-SMD_AM180"
+			(at 146.05 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7422,8 +7194,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 140.97 111.76 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2681564.pdf"
+			(at 146.05 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7433,8 +7205,19 @@
 				)
 			)
 		)
-		(property "Description" "USB 3.0 A connector"
-			(at 137.16 114.3 0)
+		(property "Description" "USB 2.0 Type-A plug, SMT mid-mount (SHOU HAN AM 180)"
+			(at 142.24 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2681564"
+			(at 142.24 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7455,21 +7238,6 @@
 		)
 		(pin "4"
 			(uuid "b7751a34-58cd-5493-a239-5714ee1fa76d")
-		)
-		(pin "5"
-			(uuid "8801bcf0-b035-5296-9a2c-1e3d7af8bc61")
-		)
-		(pin "6"
-			(uuid "c137e867-4646-540d-8890-d62c0053ada0")
-		)
-		(pin "7"
-			(uuid "4808915f-457c-56d7-a88c-033077987903")
-		)
-		(pin "8"
-			(uuid "42cca56b-9a3d-5825-aa1d-d948fbb4a239")
-		)
-		(pin "9"
-			(uuid "480bcd22-ef51-5510-ac52-aa3a6dbb211c")
 		)
 		(pin "SH"
 			(uuid "00e091ee-7d2b-5ca2-9e4b-ed9b33d2a688")
